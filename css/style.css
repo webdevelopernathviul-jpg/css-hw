@@ -1,0 +1,73 @@
+
+/* container for all product card */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+/* individual product card */
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 220px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* discount tag */ 
+.discount-badge {
+    background-color: #663399; /* Purple*/
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+    position: absolute;
+    margin: 10px;
+}
+
+/* product image */
+.product-image {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* product details */
+.product-info {
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    min-height: 40px;
+}
+
+.product-price {
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product-original-price {
+    text-decoration:line-through;
+    color: #999;
+    font-size: 14px;
+}
+/* grid that places cards side-by-side */
+.product-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--gap);
+}
